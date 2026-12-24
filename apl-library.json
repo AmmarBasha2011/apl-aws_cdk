@@ -1,0 +1,20 @@
+{
+  "name": "aws_cdk",
+  "package": "aws-cdk-lib",
+  "version": "1.0.0",
+  "title": "مكتبة aws_cdk للغة APL",
+  "description": "مكتبة aws_cdk للغة APL. كلمات عربية للغة APL تلف حزمة aws_cdk.",
+  "entry": "aws_cdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws-cdk-lib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aws_cdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aws_cdk"
+}
